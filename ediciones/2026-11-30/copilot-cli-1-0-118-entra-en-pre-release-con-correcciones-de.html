@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copilot CLI 1.0.118 entra en pre-release con correcciones de sandbox, MCP y sesiones · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-11-30">← 30 de noviembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Copilot CLI 1.0.118 entra en pre-release con correcciones de sandbox, MCP y sesiones</h1>
+      <p class="np-art__dek">Las tres builds preliminares publicadas entre el 27 y el 28 de noviembre arreglan una condición de carrera al habilitar servidores MCP, protegen la configuración de Git en repos con sandbox y corrigen el comportamiento de /logout.</p>
+      <div class="np-art__cuerpo"><p>GitHub publicó entre el 27 y el 28 de noviembre las pre-releases 1.0.118-0, 1.0.118-1 y 1.0.118-2 de Copilot CLI, el siguiente ciclo después de la versión estable 1.0.117. No traen funciones nuevas: son rondas de correcciones centradas en sandbox, MCP y manejo de sesiones.</p><p>En MCP, ejecutar copilot mcp enable y copilot mcp disable al mismo tiempo ya no sobrescribe los cambios hechos a otros servidores, y los turnos interactivos dejan de fallar cuando el output schema de una herramienta trae un anyOf nulo. En sandbox, la configuración y los hooks de Git permanecen de solo lectura en repositorios a los que se concedió escritura mediante readwritePaths, /sandbox policy lista los certificados CA adicionales en los que confía el sandbox (incluidos los de managed settings), y en Linux con Bubblewrap 0.11+ sin setuid los comandos arrancan aunque una ruta denegada bajo un montaje de solo lectura aún no exista.</p><p>En sesiones y agentes, /logout mantiene la sesión cerrada en lugar de volver a entrar con otra credencial, los custom agents de la organización usan su modelo configurado cuando no se pasa --model, y el pie de /tasks muestra el reasoning effort y el nivel de contexto de los subagentes que lanzan sus propios subagentes. Copilot Fusion marca como abortados los comandos de shell interrumpidos con Ctrl+C, también después de reanudar.</p><p>El resto son detalles de terminal: tras una búsqueda en el historial con Ctrl+R, las flechas recorren los prompts sin aplicar sugerencias ocultas; las pestañas Issues y Pull requests aparecen al añadir un remoto de GitHub sin reiniciar; y en Windows la autenticación de Git para marketplaces de plugins ya no abre una ventana de consola extra.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://github.com/github/copilot-cli/releases" target="_blank" rel="noopener">GitHub — copilot-cli releases ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-11-30"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
