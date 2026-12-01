@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code 2.1.333 añade soporte de REVIEW.md en /code-review, amplía la API de mods y corrige varios cuelgues · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-01">← 1 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Claude Code 2.1.333 añade soporte de REVIEW.md en /code-review, amplía la API de mods y corrige varios cuelgues</h1>
+      <p class="np-art__dek">La versión del 30 de noviembre permite detener un solo agente de un workflow, deja de re-adjuntar archivos tras la compactación y arregla esperas de hasta diez minutos en varios escenarios.</p>
+      <div class="np-art__cuerpo"><p>Anthropic publicó Claude Code 2.1.333 el 30 de noviembre. El cambio más visible para el día a día es que las revisiones locales con /code-review ahora siguen el archivo REVIEW.md de la raíz del repositorio, tomado de la rama por defecto, lo que permite fijar criterios de revisión por proyecto. Además, Claude puede detener un agente concreto de un workflow sin interrumpir a los demás, y los archivos subidos, las descargas y los resultados guardados de herramientas ya no se vuelven a adjuntar después de una compactación: se releen solo cuando hacen falta.</p><p>Buena parte de la versión se dedica a los mods, las extensiones de la interfaz. Ganan eventos de estado de sesión (ocupado, esperando, inactivo), la posibilidad de reanudar, limpiar, ramificar o rebobinar la conversación entre turnos, completions en streaming, respuestas JSON con schema, operaciones de archivos con compare-and-set y envío de registros propios a un collector de OpenTelemetry. El comando /plugin estrena una pestaña Built-in que lista los plugins integrados e indica cuáles bloquea la organización.</p><p>En correcciones destaca un grupo de cuelgues: claude -p ya no pierde el final de la salida cuando el lector va lento, el primer prompt deja de esperar hasta diez minutos si git status se atasca (continúa a los 30 segundos), y se resuelven bloqueos al leer archivos grandes, con servidores MCP por HTTP que cierran el stream sin responder y con language servers de plugins que no arrancan. También se corrige un consumo de memoria de varios gigabytes en Linux cuando un build crea y borra muchos archivos.</p><p>Para equipos que usan el SDK hay un cambio de comportamiento: las sesiones terminan comandos en segundo plano, monitores y wakeups cuando el host desaparece y no queda ningún subagente activo, con una variable de entorno para desactivarlo.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">Claude Code Docs — Changelog ↗</a></li><li><a class="link-muted" href="https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md" target="_blank" rel="noopener">GitHub — anthropics/claude-code CHANGELOG.md ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-01"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>

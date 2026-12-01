@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA abre AutoFA, un toolkit que agrupa los fallos de una evaluación por causa y les asigna responsable: modelo, harness o tarea · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-01">← 1 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Herramientas</span>
+      <h1 class="np-art__title">NVIDIA abre AutoFA, un toolkit que agrupa los fallos de una evaluación por causa y les asigna responsable: modelo, harness o tarea</h1>
+      <p class="np-art__dek">En lugar de quedarse en la puntuación agregada, AutoFA busca patrones recurrentes de fallo. Está en GitHub como research preview.</p>
+      <div class="np-art__cuerpo"><p>NVIDIA liberó el 30 de noviembre AutoFA, un toolkit open source de análisis de fallos para evaluaciones de IA, presentado en un artículo en el blog de Hugging Face y con código en el repositorio NVIDIA/AutoFA de GitHub. Parte de una idea práctica: una puntuación global dice cuánto falla un modelo, pero no por qué. AutoFA toma las ejecuciones fallidas, las agrupa por causa recurrente sin depender de una taxonomía fija y atribuye cada fallo a un responsable: el modelo, el harness o la propia tarea y su evaluador.</p><p>Los casos de estudio ilustran la utilidad. En BabyVision, el 26% de los fallos de un modelo de visión se explica porque se apoya en las convenciones de respuesta del benchmark. En DeepSWE, uno de los dos motivos más frecuentes de fallo de un agente de código es que se inventa reglas más estrictas que nadie pidió.</p><p>En las pruebas de NVIDIA, la herramienta identificó 31 modos de fallo calificados como buenos frente a uno solo de una línea base de una sola pasada; no hay evaluación independiente. El README lo describe como research preview, no listo para producción, y el roadmap incluye generación de datos de entrenamiento, señales de recompensa, detección de fallos de harness y reportes públicos de fallos para modelos abiertos.</p><p>Para quien mantiene evals de agentes, separar los fallos del modelo de los del harness o de un grader defectuoso es justo lo que suele consumir más tiempo de revisión manual.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://fosswire.org/news/nvidia-releases-autofa-an-open-source-toolkit-for-diagnosing" target="_blank" rel="noopener">FOSSwire ↗</a></li><li><a class="link-muted" href="https://urgent.news/2026/11/30/nvidia-open-sources-autofa-to-explain-why-ai-models-fail" target="_blank" rel="noopener">urgent.news ↗</a></li><li><a class="link-muted" href="https://explainx.ai/blog/nvidia-autofa-failure-analysis-toolkit-open-source-2026" target="_blank" rel="noopener">explainx.ai ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-01"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
