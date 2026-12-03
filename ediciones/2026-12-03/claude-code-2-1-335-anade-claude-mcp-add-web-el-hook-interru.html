@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code 2.1.335 añade `claude mcp add --web`, el hook `Interrupt`, /desktop en Linux y una auditoría de harness para agentes · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-03">← 3 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Claude Code 2.1.335 añade `claude mcp add --web`, el hook `Interrupt`, /desktop en Linux y una auditoría de harness para agentes</h1>
+      <p class="np-art__dek">La nueva versión permite registrar un servidor MCP remoto como conector de claude.ai desde la terminal, abre archivos con un clic junto al chat y suma decenas de correcciones.</p>
+      <div class="np-art__cuerpo"><p>Anthropic publicó Claude Code 2.1.335. Entre lo nuevo destaca `claude mcp add --web`, que da de alta un servidor MCP remoto como conector de claude.ai directamente desde la terminal (en planes de pago), y el autocompletado con Tab para los argumentos de `/model`, `/effort`, `/mcp`, `/advisor`, `/tui` y `/color`.</p><p>Para quien extiende la herramienta llega un evento de hook `Interrupt`, que se dispara cuando un turno se interrumpe e indica si lo detuvo una persona, otra sesión o el sistema; los mods ya pueden registrar hooks con `on()` dentro de `session.start`, y las sesiones en la nube cargan los plugins y mods guardados en `.claude/skills` del repositorio. También se estrena `/claude-api harness-audit`, que localiza código de harness de agentes escrito para modelos anteriores (límites de bucle, subagentes, gestión de contexto) y propone los cambios como diff.</p><p>En la interfaz, el modo de pantalla completa permite hacer clic en una ruta de archivo para verlo al lado del chat en la línea citada, `/desktop` y `claude --desktop` llegan a escritorios Linux, y `/access` muestra los programas de verificación de la cuenta. Hay además un flujo para terminar el inicio de sesión contra el gateway de la organización por SSH o en Linux sin pantalla.</p><p>La lista de correcciones es larga: agentes aislados en worktrees que fallaban al arrancar varios a la vez, `~/.claude.json` reemplazado por valores por defecto tras un error de disco, `/import` que destruía un `CLAUDE.md` no guardado en UTF-8, y servidores MCP con tokens OAuth de cinco minutos que refrescaban el token antes de cada petición. Como cambio de comportamiento, en organizaciones gestionadas desde la Enterprise Admin Console los servidores MCP locales se detienen si el administrador desactiva esa opción, salvo los que estén en la allowlist.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md" target="_blank" rel="noopener">Claude Code — CHANGELOG.md (GitHub) ↗</a></li><li><a class="link-muted" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">Claude Code Docs — Changelog ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-03"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
