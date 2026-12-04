@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniMax presenta M4: un MoE multimodal de 2.74 billones de parámetros con contexto de 1M de tokens, y la API ya está activa · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-04">← 4 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Modelos</span>
+      <h1 class="np-art__title">MiniMax presenta M4: un MoE multimodal de 2.74 billones de parámetros con contexto de 1M de tokens, y la API ya está activa</h1>
+      <p class="np-art__dek">El modelo activa 66 mil millones de parámetros por token y acepta texto, imagen y video. La API cuesta 0.80 dólares de entrada y 3.10 de salida por millón de tokens; los pesos abiertos están prometidos, pero aún no se publican.</p>
+      <div class="np-art__cuerpo"><p>La empresa china MiniMax lanzó el 3 de diciembre M4, su nuevo modelo insignia. Es un Mixture-of-Experts nativamente multimodal con 2.74 billones de parámetros en total (2.74 trillion en la notación anglosajona), de los cuales se activan 66 mil millones por token, y una ventana de contexto de un millón de tokens. Recibe texto, imagen y video, y responde en texto.</p><p>Según la documentación técnica que acompaña el lanzamiento, cada capa MoE tiene 384 expertos enrutados con selección top-4 más un experto compartido, y la entrada visual pasa por un vision transformer de 631 millones de parámetros. El modelo se apoya en MiniMax Sparse Attention 2 y en MFlashKV, un esquema que mueve el KV cache a SSD para aliviar la presión sobre la memoria HBM.</p><p>Ese último punto explica el enfoque del proyecto: M4 está pensado para rendir en hardware sin NVIDIA. MiniMax reporta 1,589 tokens por segundo por chip en un Huawei Ascend 950DT, manteniendo 100 tokens por segundo por usuario. Esa cifra y los resultados de benchmarks son datos del propio fabricante, sin verificación independiente.</p><p>La API ya está disponible a 0.80 dólares por millón de tokens de entrada y 3.10 de salida. Sobre la apertura hay que ser preciso: MiniMax lo presenta como modelo open-weight, pero al momento del anuncio los pesos no estaban publicados y la compañía dijo que llegarían en las próximas semanas.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/" target="_blank" rel="noopener">MarkTechPost — Meet MiniMax M4 ↗</a></li><li><a class="link-muted" href="https://chinaaiwire.com/news/minimax-m4-open-weight-moe-274t-context" target="_blank" rel="noopener">China AI Wire — MiniMax Previews Open-Weight M4 ↗</a></li><li><a class="link-muted" href="https://dev.ua/en/news/kytaiska-kompaniia-minimax-predstavyla-novu-model-m4-1796376960" target="_blank" rel="noopener">dev.ua — MiniMax introduces new M4 model ↗</a></li><li><a class="link-muted" href="https://technewsreel.com/software-and-development/minimax-launches-m4-a-2-74-trillion-parameter-open-weight-multimodal-model" target="_blank" rel="noopener">TechNewsReel — MiniMax Launches M4 ↗</a></li><li><a class="link-muted" href="https://apimaster.ai/blog/minimax-m4-api" target="_blank" rel="noopener">APIMaster — MiniMax M4 Released December 3 ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-04"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>

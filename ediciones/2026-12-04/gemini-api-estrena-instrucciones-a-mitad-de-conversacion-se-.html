@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemini API estrena instrucciones a mitad de conversación: se pueden cambiar system instructions y tools sin invalidar el prompt cache · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-04">← 4 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Herramientas</span>
+      <h1 class="np-art__title">Gemini API estrena instrucciones a mitad de conversación: se pueden cambiar system instructions y tools sin invalidar el prompt cache</h1>
+      <p class="np-art__dek">La Interactions API añade en public preview el paso `system_input`, que permite actualizar las instrucciones de sistema y las function tools en cualquier turno. Funciona con todos los modelos Gemini 4 y no tiene cargo adicional.</p>
+      <div class="np-art__cuerpo"><p>Google anunció el 3 de diciembre una función en public preview para la Interactions API de Gemini que permite modificar las instrucciones de sistema y las herramientas de un agente en cualquier turno de la conversación. El mecanismo es un nuevo paso llamado `system_input`, que se encadena al turno anterior mediante `previous_interaction_id`, de modo que el servidor recupera el historial guardado en lugar de que la aplicación lo reenvíe.</p><p>El cambio ataca un dilema conocido por quien construye agentes de sesiones largas. Hasta ahora había dos atajos, ambos con costo: meter las nuevas reglas dentro de un mensaje de usuario conservaba el caché pero no tenía autoridad de sistema, y reescribir la instrucción de sistema o la lista de tools invalidaba el prompt cache. Según la cobertura del anuncio, el nuevo paso tiene la misma autoridad que la instrucción de sistema original, prevalece sobre los mensajes de usuario y, si hay instrucciones en conflicto, el modelo sigue la más reciente.</p><p>Las herramientas se agregan o se retiran durante la sesión con los campos `added_tools` y `removed_tools`; si ambos aparecen en el mismo paso, primero se procesan las eliminaciones. Por ahora solo se admiten function tools: las tools de servidores MCP quedan fuera.</p><p>La preview cubre todos los modelos Gemini 4 a través del endpoint v1beta de la Interactions API y no tiene un recargo propio. El soporte en Gemini Enterprise Agent Platform está anunciado para más adelante.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Google Blog — Mid-conversation system instructions in the Gemini API ↗</a></li><li><a class="link-muted" href="https://x.com/GoogleAIStudio/status/2128550175950135454" target="_blank" rel="noopener">Google AI Studio en X ↗</a></li><li><a class="link-muted" href="https://www.techzine.eu/news/devops/146310/gemini-api-adjusts-agent-rules-without-breaking-the-cache/" target="_blank" rel="noopener">Techzine — Gemini API adjusts agent rules without breaking the cache ↗</a></li><li><a class="link-muted" href="https://www.unite.ai/google-adds-mid-conversation-instructions-to-gemini-api-preserving-cache/" target="_blank" rel="noopener">Unite.AI — Google Adds Mid-Conversation Instructions to Gemini API ↗</a></li><li><a class="link-muted" href="https://cctest.ai/en/articles/gemini-api-adds-mid-conversation-updates-for-instructions-and-tools" target="_blank" rel="noopener">CCTest — Gemini API: Update Instructions and Tools Mid-Conversation ↗</a></li><li><a class="link-muted" href="https://techbytes.app/posts/introducing-mid-conversation-instructions-in-the-gemini-api/" target="_blank" rel="noopener">TechBytes — Mid-conversation instructions in the Gemini API ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-04"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>

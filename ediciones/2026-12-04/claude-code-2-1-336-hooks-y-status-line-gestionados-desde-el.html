@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Code 2.1.336: hooks y status line gestionados desde el Enterprise Admin Console, base URL para Bedrock y Foundry, y más de cien correcciones · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-04">← 4 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Claude Code 2.1.336: hooks y status line gestionados desde el Enterprise Admin Console, base URL para Bedrock y Foundry, y más de cien correcciones</h1>
+      <p class="np-art__dek">La versión del 3 de diciembre amplía la administración centralizada para empresas, acelera Glob en repositorios grandes, reduce el consumo de memoria y arregla cuelgues, comandos Bash que seguían vivos en Windows y tareas programadas que se desfasaban una hora.</p>
+      <div class="np-art__cuerpo"><p>Anthropic publicó el 3 de diciembre Claude Code 2.1.336, una versión con mucho peso en administración empresarial. Las organizaciones gestionadas desde el Enterprise Admin Console ahora pueden distribuir hooks y una status line como parte de la configuración administrada, y el nuevo ajuste `allowedAdminConsoleOrgUUIDs` aplica la configuración de una organización tras el inicio de sesión sin bloquear el uso de API keys y tokens, a diferencia de `forceLoginOrgUUID`. Las conexiones a Amazon Bedrock, Mantle, Agent Platform de Google Cloud y Microsoft Foundry aceptan una base URL, y `/login` permite entrar por un proveedor de identidad cuando hay un proxy de Bedrock.</p><p>En el día a día hay varias mejoras: `/help` tiene buscador, desde Remote Control se puede responder el permiso que pide un agente compañero, `/model` oculta los modelos retirados y auto mode revisa más comandos de Bash y PowerShell. `claude plugin validate` advierte sobre archivos dentro de la carpeta `bin/` de un plugin, y con `--strict` falla. También cambia el aviso de confianza de `--add-dir`: responder que no normalmente arranca la sesión sin ese directorio en vez de cerrarla.</p><p>En rendimiento, baja el uso de memoria en sesiones retomadas, con muchos servidores MCP y en corridas largas de `claude -p` y del SDK; los patrones de Glob que nombran una carpeta, como `src/**/*.ts`, solo buscan dentro de ella; y WebFetch se rinde tras 30 segundos sin recibir datos, configurable con `CLAUDE_CODE_WEBFETCH_SILENCE_MS`.</p><p>La lista de correcciones supera el centenar. Entre las más visibles: las ediciones grandes ya no congelan la interfaz, salir de un worktree no se queda colgado con un git lento, los comandos Bash detenidos en Windows ya no dejan scripts corriendo, los hooks de plugins no se pierden después de `/reload-plugins` y las tareas nuevas de `/schedule` dejan de moverse una hora con el cambio de horario.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://code.claude.com/docs/en/changelog" target="_blank" rel="noopener">Claude Code Docs — Changelog ↗</a></li><li><a class="link-muted" href="https://x.com/ClaudeCodeLog/status/2128589424736731315" target="_blank" rel="noopener">Claude Code Changelog en X ↗</a></li><li><a class="link-muted" href="https://www.claudeupdates.dev/version/2.1.336" target="_blank" rel="noopener">claudeupdates.dev — Claude Code v2.1.336 Release Notes ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-04"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
