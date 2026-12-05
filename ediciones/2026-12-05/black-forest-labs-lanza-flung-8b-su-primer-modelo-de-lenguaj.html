@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Black Forest Labs lanza FLUNG 8B, su primer modelo de lenguaje: genera texto refinando bloques de 128 tokens en paralelo · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-05">← 5 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Investigación</span>
+      <h1 class="np-art__title">Black Forest Labs lanza FLUNG 8B, su primer modelo de lenguaje: genera texto refinando bloques de 128 tokens en paralelo</h1>
+      <p class="np-art__dek">El laboratorio detrás de FLUX publicó en Hugging Face un modelo de flujo de 7.9 mil millones de parámetros que no genera token por token. Es solo para investigación no comercial.</p>
+      <div class="np-art__cuerpo"><p>Black Forest Labs, conocido por los modelos de imagen FLUX, publicó el 4 de diciembre FLUNG 8B, su primer modelo de lenguaje. En lugar de la generación autorregresiva habitual, donde cada token se produce después del anterior, FLUNG es un modelo de flujo: redacta un bloque de 128 tokens de golpe y lo va refinando en pasadas sucesivas.</p><p>El modelo tiene 7.9 mil millones de parámetros (9.0 mil millones si se cuentan los embeddings). Se entrenó con aproximadamente un billón de tokens de datos públicos mediante variational flow matching y después recibió un post-entrenamiento para chat. Según la cobertura, por defecto produce unos 4.8 tokens por forward pass, y hasta 6.5 con early stopping. Ojo con esa métrica: mide tokens por evaluación de la red, no una aceleración en tiempo real.</p><p>Los resultados reportados son mixtos y conviene leerlos así. Queda por delante de otros modelos de difusión de texto como LLaDA y Dream, pero por detrás de un autorregresivo de tamaño comparable como OLMo 3 7B; frente a iLLaDA 8B pierde en MATH y empata o gana en GSM8K y en benchmarks de código.</p><p>Los pesos se distribuyen con licencia CC BY-NC 4.0 y el propio laboratorio aclara que no está pensado para uso comercial ni para producción. Se entrenó sobre todo con texto y código en inglés, no se ha evaluado en otros idiomas, y el paper que lo acompaña es un preprint sin revisión por pares.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://alphasignal.ai/model/black-forest-labs-flung-8b-generates-6-5-tokens-per-pass-without-autoregressive" target="_blank" rel="noopener">AlphaSignal ↗</a></li><li><a class="link-muted" href="https://ai.info/news/black-forest-labs-flung-8b-language-flow-model" target="_blank" rel="noopener">ai.info ↗</a></li><li><a class="link-muted" href="https://superpowerdaily.com/posts/black-forest-labs-releases-a-language-model-that-refines-128-tokens-at-once" target="_blank" rel="noopener">Superpower Daily ↗</a></li><li><a class="link-muted" href="https://i10x.ai/news/flung-8b-black-forest-labs-language-flow-model-benchmarks-license" target="_blank" rel="noopener">i10X News ↗</a></li><li><a class="link-muted" href="https://chipdispatch.com/articles/black-forest-labs-ships-flung-8b-its-first-language-model" target="_blank" rel="noopener">Chip Dispatch ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-05"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>

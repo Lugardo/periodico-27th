@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Codex CLI 0.174.0 permite iniciar y retomar chats de la nube desde la terminal con `codex --cloud` · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-05">← 5 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Codex CLI 0.174.0 permite iniciar y retomar chats de la nube desde la terminal con `codex --cloud`</h1>
+      <p class="np-art__dek">OpenAI unifica las tareas locales y de la nube en una sola lista, rediseña `/status` y verifica la firma de los plugins remotos antes de extraerlos.</p>
+      <div class="np-art__cuerpo"><p>OpenAI publicó el 4 de diciembre la versión 0.174.0 de Codex CLI. El cambio principal es que las sesiones de la nube ya se manejan desde la terminal: `codex --cloud` inicia un chat en la nube y `codex resume --cloud` reabre uno existente. Con `--env` se elige el entorno, y la CLI recuerda la elección por proyecto.</p><p>Las tareas locales y las de la nube aparecen ahora juntas en el Agent Command Center, y con `features.tui_workspace` activado la lista puede quedarse al lado de la conversación en terminales anchas. `/diff` puede abrirse junto al chat, las citas de archivos resaltan el rango completo de líneas, y `/status` pasa a ser un reporte con pestañas que muestra uso en vivo, rate limits y los permisos confirmados del chat activo. El inicio de sesión incluye una configuración guiada para Google Cloud Vertex AI y para gateways propios, que pueden poblar el selector de modelos desde su endpoint `/models`.</p><p>En seguridad y fiabilidad hay varios arreglos que importan para uso automatizado. Las instalaciones y actualizaciones de plugins remotos verifican el digest y la firma de los archivos firmados antes de extraerlos. Los chats de solo lectura conservan sus restricciones al retomarlos, y los sandboxes de Linux y Windows aplican los límites de filesystem aunque se llegue a un directorio por un symlink o un junction. `codex exec` respeta las aprobaciones configuradas en chats nuevos y rechaza las solicitudes que requieren aprobación interactiva.</p><p>También se corrige que al pegar varias líneas el mensaje se enviara antes de tiempo, y la reconexión a la nube ahora recupera las respuestas perdidas sin borrar el borrador.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://github.com/openai/codex/releases/tag/rust-v0.174.0" target="_blank" rel="noopener">openai/codex — release rust-v0.174.0 (GitHub) ↗</a></li><li><a class="link-muted" href="https://developers.openai.com/codex/changelog" target="_blank" rel="noopener">OpenAI Developers — Codex changelog ↗</a></li><li><a class="link-muted" href="https://ai-tldr.dev/releases/openai-codex-cli-0-174/" target="_blank" rel="noopener">AI TLDR ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-05"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
