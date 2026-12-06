@@ -67,5 +67,6 @@
  "2026-12-02": "Amazon libera Ergo, su modelo open-weights de 1.1T, y lleva Claude a los data centers de sus clientes, mientras Anthropic publica un ataque teórico a la criptografía post-cuántica",
  "2026-12-03": "Google estrena Gemini 4 Live con voz en 0.39 segundos, OpenAI se queda en Grok Build y Aurora aprende a ramificarse para los agentes",
  "2026-12-04": "Gemini API permite cambiar instrucciones y tools a mitad de la conversación sin romper el caché, MiniMax presenta M4 y GitHub abre los repositorios SHA-256",
- "2026-12-05": "Alibaba abre los pesos del primer Qwen4 y Black Forest Labs debuta en texto con un modelo de flujo, mientras Claude Code y Codex CLI llevan más trabajo a segundo plano y a la nube"
+ "2026-12-05": "Alibaba abre los pesos del primer Qwen4 y Black Forest Labs debuta en texto con un modelo de flujo, mientras Claude Code y Codex CLI llevan más trabajo a segundo plano y a la nube",
+ "2026-12-06": "Anthropic y OpenAI admiten que sus modelos sin publicar hallaron debilidades criptográficas y adelantan su migración post-cuántica a 2027, mientras Antigravity lleva /swarm y terminal a sus agentes remotos"
 }
