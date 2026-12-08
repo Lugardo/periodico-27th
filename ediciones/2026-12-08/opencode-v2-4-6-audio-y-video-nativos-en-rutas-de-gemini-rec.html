@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenCode v2.4.6: audio y video nativos en rutas de Gemini, recuperación automática ante adjuntos rechazados y bloqueo de acceso remoto para empresas · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-08">← 8 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">OpenCode v2.4.6: audio y video nativos en rutas de Gemini, recuperación automática ante adjuntos rechazados y bloqueo de acceso remoto para empresas</h1>
+      <p class="np-art__dek">El agente de código open source mejora el manejo de medios, añade una política administrada para desactivar el pairing remoto y retira el flag experimental de velocidad de modelo.</p>
+      <div class="np-art__cuerpo"><p>OpenCode publicó el 8 de diciembre la versión v2.4.6. En las rutas nativas de Gemini, el agente ahora puede leer directamente archivos de audio y video en 15 formatos, con presupuestos de tamaño y estimaciones para la compactación. Si un proveedor rechaza una petición por exceso de adjuntos o por tamaño, la sesión se recupera sola recortando primero los medios inline más antiguos y compactando después. Los PDF protegidos con contraseña se detectan antes de enviarse.</p><p>Para entornos corporativos se añade una acción de política administrada que bloquea el acceso remoto (enlaces de pairing, sesiones emparejadas, peticiones que no sean de loopback y túneles) sin afectar el uso local. Los binarios auxiliares de Windows pasan a firmarse en el release y los hosts indicados con `--server` reciben `http://` si son loopback y `https://` si son remotos, rechazando otros esquemas.</p><p>En Code Mode aparece una herramienta `classify` cuando hay modelos de decisión disponibles, el motor de JavaScript sube a 0.15.0 y las automatizaciones de subagentes pueden fijar un modelo destino. Se retiran el flag experimental de velocidad de modelo, los comandos `/speed` y `/fast` y el selector asociado.</p><p>En Desktop, pegar una imagen inserta una píldora `@filename` y `@` lista los adjuntos con miniaturas. En el TUI, `/usage` muestra las ventanas de 5 horas, semanal y mensual de OpenCode Go, y un nuevo ajuste `prompt.hints` permite ocultar las pistas de atajos. Entre las correcciones figuran el replay de tool calls de OpenAI Responses y la eliminación de `OSC7577_TOKEN` de los entornos de procesos hijos.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://github.com/sst/opencode/releases" target="_blank" rel="noopener">OpenCode (GitHub Releases) ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-08"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>

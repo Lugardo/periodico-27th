@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI Agents SDK v1.0.0-alpha.5: salida tipada con Pydantic, guardrails sobre tool calls y control de variables de entorno en el sandbox · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-08">← 8 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Herramientas</span>
+      <h1 class="np-art__title">OpenAI Agents SDK v1.0.0-alpha.5: salida tipada con Pydantic, guardrails sobre tool calls y control de variables de entorno en el sandbox</h1>
+      <p class="np-art__dek">La quinta alpha de la línea 1.0 del SDK de Python, ya basada en el motor de Codex, añade subagentes con nombre, hooks de ejecución y compactación de sesiones bajo demanda.</p>
+      <div class="np-art__cuerpo"><p>OpenAI publicó el 7 de diciembre en GitHub la prerelease v1.0.0-alpha.5 de su Agents SDK para Python. La línea 1.0 ejecuta por defecto el loop de agente de Codex dentro del proceso de Python y usa el namespace `openai_agents`; las aplicaciones v0 necesitan el mapeo de imports a `openai_agents.classic` y se recomienda probarlas en un entorno virtual separado, porque ambas líneas comparten nombres de paquete. La última versión estable sigue siendo la v0.26.2.</p><p>Esta alpha permite pasar un modelo de Pydantic como `output_type`: la respuesta se valida y el valor tipado queda en `result.final_output`, mientras el texto original se conserva en `result.output_text`. Los handoffs pueden apuntar a un agente por nombre, se pueden registrar roles de subagente nativos y `usage.turn_with_subagents` suma sus tokens al total del turno.</p><p>Los guardrails ahora pueden revisar el input del usuario, las llamadas a herramientas y la respuesta final, y `RunHooks` observa peticiones y respuestas del modelo. También se puede redirigir un turno activo por ID o detenerlo cuando terminen las herramientas en curso, compactar el historial de una sesión bajo demanda y reanudar una aprobación de herramienta local pendiente tras el reinicio de un worker.</p><p>En el sandbox, `inherit_env=&quot;all&quot;` deja que los comandos lean variables del executor como `DOCKER_HOST`; el valor por defecto, `&quot;core&quot;`, limita lo heredado. La nota de actualización advierte que `DOCKER_HOST` debe definirse en el executor antes de iniciar `codex exec-server`, ya que fijarlo solo en el cliente de Python no llega a un executor separado, y que hay que activarlo por ejecución y de nuevo al restaurar una sesión.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://github.com/openai/openai-agents-python/releases" target="_blank" rel="noopener">openai-agents-python (GitHub Releases) ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-08"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
