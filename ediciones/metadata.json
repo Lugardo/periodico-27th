@@ -70,5 +70,6 @@
  "2026-12-05": "Alibaba abre los pesos del primer Qwen4 y Black Forest Labs debuta en texto con un modelo de flujo, mientras Claude Code y Codex CLI llevan más trabajo a segundo plano y a la nube",
  "2026-12-06": "Anthropic y OpenAI admiten que sus modelos sin publicar hallaron debilidades criptográficas y adelantan su migración post-cuántica a 2027, mientras Antigravity lleva /swarm y terminal a sus agentes remotos",
  "2026-12-07": "Unsloth afina Qwen4 directamente sobre GGUF, Qwen Code suma un REPL de JavaScript por sesión y NeurIPS premia el trabajo que atacó el olvido catastrófico",
- "2026-12-08": "vLLM 0.35 y Claude Code 2.1.339 llegan cargados de cambios mientras Cohere abre Transcribe 2 bajo Apache 2.0"
+ "2026-12-08": "vLLM 0.35 y Claude Code 2.1.339 llegan cargados de cambios mientras Cohere abre Transcribe 2 bajo Apache 2.0",
+ "2026-12-09": "Google lanza Nano Banana 3 con capas y SVG editable, Meta abarata Muse Ember 1.1 y los agentes de terminal de Anthropic, OpenAI y Google publican versiones nuevas"
 }
