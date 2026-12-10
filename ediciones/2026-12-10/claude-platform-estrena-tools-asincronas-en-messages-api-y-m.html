@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Platform estrena tools asíncronas en Messages API y Managed Agents, y extiende las permission policies a custom tools · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-10">← 10 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Agentic coding</span>
+      <h1 class="np-art__title">Claude Platform estrena tools asíncronas en Messages API y Managed Agents, y extiende las permission policies a custom tools</h1>
+      <p class="np-art__dek">Las release notes del 9 de diciembre traen async tools para que Claude siga trabajando mientras una herramienta lenta corre, y políticas de permisos que ahora cubren también las custom tools de Managed Agents.</p>
+      <div class="np-art__cuerpo"><p>Anthropic publicó el 9 de diciembre en las release notes de Claude Platform un cambio de fondo en cómo el modelo interactúa con herramientas lentas. Con las async tools, una llamada a herramienta ya no congela el turno: Claude puede seguir razonando o respondiendo, y cuando no le queda nada útil por hacer invoca una herramienta de espera hasta que llegue el resultado. La función llega al Messages API y, en beta, a Managed Agents, donde se activa por sesión.</p><p>El segundo anuncio toca la seguridad de los agentes gestionados: las permission policies, que hasta ahora aplicaban a herramientas MCP, se extienden a las custom tools. Los modos disponibles permiten ejecutar siempre, pedir aprobación siempre, o dejar que el servidor evalúe cada llamada y decida si la ejecuta, la rechaza o la pausa para revisión humana.</p><p>Las mismas notas mencionan que los self-hosted agents ya se pueden pausar. Para quien construye agentes con pipelines largos (builds, tests, scraping, consultas pesadas), el combo cambia el diseño: menos polling manual y menos workarounds para mantener viva la conversación, con un control de permisos más granular sobre herramientas propias.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Claude Platform Docs – Release notes ↗</a></li><li><a class="link-muted" href="https://dev.to/paullovelace/claude-async-tools-are-now-generally-available-and-explore-turns-artifacts-into-a-shared-library-2kk" target="_blank" rel="noopener">DEV Community ↗</a></li><li><a class="link-muted" href="https://opentools.ai/news/claude-async-tools-managed-agents-permission-policies-pause-guide" target="_blank" rel="noopener">OpenTools ↗</a></li><li><a class="link-muted" href="https://news.sulat.com/2026/12/10/claude-async-tools/" target="_blank" rel="noopener">Sulat AI &amp; Tech News ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-10"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
