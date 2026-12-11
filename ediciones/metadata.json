@@ -72,5 +72,6 @@
  "2026-12-07": "Unsloth afina Qwen4 directamente sobre GGUF, Qwen Code suma un REPL de JavaScript por sesión y NeurIPS premia el trabajo que atacó el olvido catastrófico",
  "2026-12-08": "vLLM 0.35 y Claude Code 2.1.339 llegan cargados de cambios mientras Cohere abre Transcribe 2 bajo Apache 2.0",
  "2026-12-09": "Google lanza Nano Banana 3 con capas y SVG editable, Meta abarata Muse Ember 1.1 y los agentes de terminal de Anthropic, OpenAI y Google publican versiones nuevas",
- "2026-12-10": "Claude estrena tools asíncronas y permisos para custom tools, Google lleva su agente Gemini a todo el mundo con modelos de terceros, y OpenAI y Anthropic endurecen sus salvaguardas"
+ "2026-12-10": "Claude estrena tools asíncronas y permisos para custom tools, Google lleva su agente Gemini a todo el mundo con modelos de terceros, y OpenAI y Anthropic endurecen sus salvaguardas",
+ "2026-12-11": "Anthropic eleva su evaluación de riesgo por automatización de la I+D en IA mientras Claude Code 2.1.345, Claude Duet y Gemini Transcribe 1 llegan a manos de los desarrolladores"
 }
