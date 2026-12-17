@@ -78,5 +78,6 @@
  "2026-12-13": "OpenAI publica una docena de manuscritos con una supuesta prueba de la hipótesis de Riemann extendida, mientras Washington y California firman órdenes sobre IA y Cloudflare libera Clef 2",
  "2026-12-14": "Cierra Claude Design standalone, Nvidia pone a agentes a adelgazar repositorios con Nanolize y llegan modelos abiertos pequeños de Aleph Alpha y Thinking Machines",
  "2026-12-15": "OpenAI y Google llevan sus agentes a una sola conversación, mientras DeepSeek abre un Flash que controla el escritorio",
- "2026-12-16": "Llegan los modelos de decisión: Google estrena Gemini Decision 2 y Nvidia libera el suyo con open weights, mientras Copilot gana computer use en la nube"
+ "2026-12-16": "Llegan los modelos de decisión: Google estrena Gemini Decision 2 y Nvidia libera el suyo con open weights, mientras Copilot gana computer use en la nube",
+ "2026-12-17": "Google blinda su modelo de ciberseguridad Gemini Titanium, OpenAI muestra a GPT-6 Cyber adaptando un exploit en vivo y Anthropic llena la caja de herramientas: SDK en Rust, OpenTelemetry y MCP tunnels"
 }
