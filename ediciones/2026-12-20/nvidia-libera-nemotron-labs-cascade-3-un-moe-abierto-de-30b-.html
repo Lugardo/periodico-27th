@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nvidia libera Nemotron-Labs Cascade-3, un MoE abierto de 30B con 3B activos para agentic coding · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-20">← 20 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Modelos</span>
+      <h1 class="np-art__title">Nvidia libera Nemotron-Labs Cascade-3, un MoE abierto de 30B con 3B activos para agentic coding</h1>
+      <p class="np-art__dek">El modelo, post-entrenado sobre Nemotron 3 Nano, ofrece contexto de 1M tokens, licencia OpenMDW 1.1 y soporte declarado para Claude Code, OpenCode, OpenHands y mini-swe-agent.</p>
+      <div class="np-art__cuerpo"><p>Nvidia publicó Nemotron-Labs Cascade-3, un modelo open-weights orientado a agentes de programación. Es un mixture-of-experts híbrido Mamba-Transformer de unos 30B parámetros totales y cerca de 3B activos por token, post-entrenado a partir de Nemotron-3-Nano-30B-A3B con Cascade RL y on-policy distillation multidominio sobre casi un millón de entornos y tareas. Los pesos están en Hugging Face sin gating, como nvidia/Nemotron-Labs-Cascade-3-30B-A3B.</p><p>Un cambio relevante es la licencia: deja la NVIDIA Open Model License de la generación anterior y adopta OpenMDW 1.1, la licencia permisiva de la Linux Foundation pensada para distribuir modelos. La model card lista compatibilidad con Claude Code, OpenCode, OpenHands y mini-swe-agent, y la ventana de contexto llega a 1M tokens.</p><p>Ojo con los números: los benchmarks son reportados por Nvidia y los análisis independientes señalan que lidera en solo 3 de 10 pruebas de código de su propia tabla. En bf16 los pesos ocupan unos 63 GB, así que para correrlo localmente en una sola GPU de consumo hará falta cuantizar.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://dev.to/paullovelace/nvidia-nemotron-labs-cascade-3-is-live-30b-open-coding-model-3b-active-and-the-63gb-hardware-math-eme" target="_blank" rel="noopener">DEV Community ↗</a></li><li><a class="link-muted" href="https://mlq.ai/news/nvidia-releases-open-nemotron-cascade-3-a-3b-active-coding-agent-model/" target="_blank" rel="noopener">MLQ.ai ↗</a></li><li><a class="link-muted" href="https://www.mindstudio.ai/blog/nemotron-cascade-3-agentic-coding" target="_blank" rel="noopener">MindStudio ↗</a></li><li><a class="link-muted" href="https://fourweekmba.com/ai-nvidias-open-cascade-3-coder-tops-rivals-on-3-of-10-tests/" target="_blank" rel="noopener">FourWeekMBA ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-20"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
