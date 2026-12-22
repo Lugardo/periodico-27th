@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Migrar a Claude 5.6 puede romper código: thinking siempre activo y un stop reason nuevo · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-22">← 22 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Herramientas</span>
+      <h1 class="np-art__title">Migrar a Claude 5.6 puede romper código: thinking siempre activo y un stop reason nuevo</h1>
+      <p class="np-art__dek">Las notas de la Claude Platform advierten de cambios incompatibles frente a la serie 5.5, desde editar mensajes anteriores hasta el nuevo `schema_enforcement_failed`.</p>
+      <div class="np-art__cuerpo"><p>Cambiar el ID del modelo no basta para pasar a la serie 5.6. En Opus 5.6 y Sonnet 5.6 el thinking está siempre encendido y pedir que se apague devuelve un error. Además, puede fallar el código que modifica el system prompt, las herramientas o los mensajes previos de una conversación.</p><p>Los resúmenes de thinking ahora llegan cuando termina el razonamiento, así que las interfaces que los mostraban en vivo necesitan otro indicador de progreso. Para eso aparece en beta la opción de títulos, líneas cortas de estado que se activan con `thinking.display` en `&quot;titles&quot;` y el header `thinking-display-titles-2026-12-01`.</p><p>En los modelos posteriores a Claude 5.5, las respuestas con structured outputs o tool calls estrictos pueden terminar con el stop reason `schema_enforcement_failed` si la salida nunca cumplió el esquema; hay que manejarlo y actualizar el SDK. Sonnet 5.6 usa esfuerzo `medium` por defecto, en lugar del `high` de Sonnet 5.5.</p><p>Opus 5.6 exige 30 días de retención de datos salvo que la organización sea elegible para zero data retention. Anthropic publicó una checklist de migración para cada modelo.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://platform.claude.com/docs/en/release-notes/overview" target="_blank" rel="noopener">Claude Platform Docs ↗</a></li><li><a class="link-muted" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-22"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
