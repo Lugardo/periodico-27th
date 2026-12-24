@@ -85,5 +85,6 @@
  "2026-12-20": "Desarrolladores responden al freno de Anthropic con una licencia que la excluye por nombre, mientras Nvidia libera un modelo de código de 3B activos y Hugging Face entrena agentes para trabajar en equipo",
  "2026-12-21": "El Senado de EE. UU. aprueba por unanimidad un paquete de controles a chips de IA, mientras OpenAI presume kernels escritos por sus modelos y una prueba matemática gigante, y Prime Intellect libera INTELLECT-4",
  "2026-12-22": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 al mismo precio, OpenAI reserva GPT-Ada y GPT-6.2 Cyber para clientes selectos, y el Congreso de EE. UU. manda a Trump los controles a chips de IA",
- "2026-12-23": "Miles de skills falsas para agentes reparten un infostealer desde skills.sh, OpenAI exige un safety case para cada trabajo de investigación con inferencia y Trump advierte que la ley de chips puede desatar una guerra comercial"
+ "2026-12-23": "Miles de skills falsas para agentes reparten un infostealer desde skills.sh, OpenAI exige un safety case para cada trabajo de investigación con inferencia y Trump advierte que la ley de chips puede desatar una guerra comercial",
+ "2026-12-24": "Z.ai publica los pesos de GLM-5.4, OpenAI reactiva EIM-1 tras concluir que un empleado quitó el monitoreo a propósito y AWS corrige una falla en su Serverless MCP Server"
 }
