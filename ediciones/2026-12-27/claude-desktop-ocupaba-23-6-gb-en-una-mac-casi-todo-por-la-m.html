@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Desktop ocupaba 23.6 GB en una Mac, casi todo por la máquina virtual de Cowork · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-27">← 27 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Herramientas</span>
+      <h1 class="np-art__title">Claude Desktop ocupaba 23.6 GB en una Mac, casi todo por la máquina virtual de Cowork</h1>
+      <p class="np-art__dek">Una auditoría halló 19 GB de Ubuntu y solo 318 MB de trabajo del usuario. Cuidado al limpiar: uno de los dos discos guarda archivos de tus sesiones.</p>
+      <div class="np-art__cuerpo"><p>InfoQ recogió una auditoría de Giorgio Natili sobre lo que instala Claude Desktop en macOS. En su equipo, la carpeta de la aplicación sumaba 23.6 GB. Unos 19 GB correspondían a una máquina virtual con Ubuntu 22.04 que se descarga de antemano para el modo Cowork, y solo 318 MB eran trabajo del usuario.</p><p>La máquina virtual usa dos discos. Si borras rootfs.img, la app lo reconstruye en la siguiente tarea de Cowork, así que el espacio ganado es temporal. Borrar sessiondata.img sí libera unos 10 GB, pero elimina los archivos de sesión que no hayas extraído. Natili recomienda sacar antes los resultados y las configuraciones.</p><p>La auditoría también indica que la salida a internet de la máquina virtual se limita a la API de Anthropic, PyPI y npm. Las cifras son de una sola Mac y de su historial, por lo que en la tuya pueden ser distintas.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://www.infoq.com/news/2026/12/claude-local-machine/" target="_blank" rel="noopener">InfoQ ↗</a></li><li><a class="link-muted" href="https://news.lavx.hu/article/claude-desktop-quietly-provisions-a-19-gb-ubuntu-vm-on-your-mac" target="_blank" rel="noopener">LavX News ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-27"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
