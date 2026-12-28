@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llama.cpp deja de recalcular el contexto al alternar entre conversaciones con el mismo system prompt · 27th News</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="/orbit-style.css">
+<link rel="stylesheet" href="/periodico.css">
+<script>
+(function(){try{var t=localStorage.getItem('27th-tema');
+if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+if(t==='dark')document.documentElement.classList.add('dark');}catch(e){}})();
+function toggleTema(){var d=document.documentElement.classList.toggle('dark');
+try{localStorage.setItem('27th-tema',d?'dark':'light');}catch(e){}}
+</script>
+</head>
+<body>
+  <button class="np-tema" onclick="toggleTema()" aria-label="Cambiar tema">
+<svg class="ico ico-luna" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+<svg class="ico ico-sol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+</button>
+  <div class="container-narrow np-wrap">
+    <a class="np-volver" href="/2026-12-28">← 28 de diciembre de 2026</a>
+    <article class="np-articulo">
+      <span class="np-card__cat">Infraestructura</span>
+      <h1 class="np-art__title">llama.cpp deja de recalcular el contexto al alternar entre conversaciones con el mismo system prompt</h1>
+      <p class="np-art__dek">En la prueba del autor, cada cambio pasó de reprocesar unos 7,000 tokens a solo 25. El arreglo ya está en las compilaciones del 28 de diciembre.</p>
+      <div class="np-art__cuerpo"><p>El servidor de llama.cpp tenía un problema común al trabajar con agentes: si dos conversaciones compartían un system prompt largo, una podía sobrescribir a la otra sin guardarla antes en la caché. Cada cambio obligaba a procesar de nuevo el contexto perdido.</p><p>Ahora el servidor detecta que otra conversación va a ocupar ese espacio y guarda la anterior si se perderían al menos 256 tokens. El autor lo probó con Qwen3.8-27B y dos conversaciones de 21,000 tokens que compartían 14,500. El tiempo por turno bajó de entre 2.7 y 4.1 segundos a entre 1.2 y 1.7.</p><p>El cambio llega en la compilación b13744. La siguiente, b13745, corrige otro problema: después de procesar una imagen, la lectura de texto se volvía más lenta porque el programa reservaba memoria una y otra vez. Para ese segundo arreglo no se publicaron mediciones.</p></div>
+      <div class="np-fuentes"><div class="np-fuentes__tit">Fuentes</div><ul><li><a class="link-muted" href="https://github.com/ggml-org/llama.cpp/pull/35898" target="_blank" rel="noopener">llama.cpp PR #35898 ↗</a></li><li><a class="link-muted" href="https://github.com/ggml-org/llama.cpp/pull/36083" target="_blank" rel="noopener">llama.cpp PR #36083 ↗</a></li><li><a class="link-muted" href="https://github.com/ggml-org/llama.cpp/releases" target="_blank" rel="noopener">Releases de llama.cpp ↗</a></li></ul></div>
+    </article>
+    <footer class="np-footer">
+      <a class="np-btn" href="/2026-12-28"><span>←</span> Volver a la edición</a>
+    </footer>
+  </div>
+</body>
+</html>
