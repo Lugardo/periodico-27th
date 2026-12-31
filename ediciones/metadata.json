@@ -92,5 +92,6 @@
  "2026-12-27": "Vercel elige el modelo por ti en cada petición, llama.cpp acelera hasta 24% los modelos IQ2 en Vulkan y un investigador acusa a Claude Opus de borrar datos sin avisar",
  "2026-12-28": "Fin de semana de seguridad: Claude pide revisar archivos tras una caída, Mistral confirma una intrusión en Vibe y Gemini limita la ayuda para romper cifrado",
  "2026-12-29": "Atacan servidores MCP de ByteDance que npm sigue distribuyendo sin parche, OpenSSH 10.7 corrige cientos de fallas halladas con IA y Codex Cloud muestra apps de iPhone sin Xcode",
- "2026-12-30": "Google confirma el robo de código de dos modelos Gemini 4, OpenCode 2.7.0 cambia sus permisos y LiteLLM modifica cómo calcula los costos"
+ "2026-12-30": "Google confirma el robo de código de dos modelos Gemini 4, OpenCode 2.7.0 cambia sus permisos y LiteLLM modifica cómo calcula los costos",
+ "2026-12-31": "Anthropic dice que frenó intentos de intrusión, Alibaba lanza Qwen-Image-3.5 solo por API y Qwen Code pide permiso por defecto en sus SDK"
 }
